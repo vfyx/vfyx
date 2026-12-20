@@ -25,6 +25,8 @@ Python · Tailwind CSS · Kali Linux · JavaScript · PHP · MySQL
 
 <p align="center">
   <a href="https://www.linkedin.com/in/miguel-barbosa-64774b433/"><img src="https://raw.githubusercontent.com/kqpu/kqpu/56ddc3b698000987bc9ef40d74f495ac9a157258/assets/social/linkedin.svg" width="220" height="54" alt="Meu perfil no LinkedIn" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/mg.mucci/"><img src="https://raw.githubusercontent.com/kqpu/kqpu/56ddc3b698000987bc9ef40d74f495ac9a157258/assets/social/instagram.svg" width="220" height="54" alt="Meu perfil no Instagram" /></a>
 </p>
 
 <br>
