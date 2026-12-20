@@ -23,21 +23,6 @@ Python · Tailwind CSS · Kali Linux · JavaScript · PHP · MySQL
 
 <br>
 
-### Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="https://vfyx.github.io/projeto-1.html"><strong>Linares Decor</strong></a><br>Site de toldos, cortinas e persianas sob medida, com painel para atualizar os trabalhos.<br><sub>PHP · Tailwind CSS · JavaScript · <a href="https://github.com/vfyx/linares-decor">código</a></sub></td>
-    <td width="50%" valign="top"><a href="https://vfyx.github.io/projeto-2.html"><strong>Rony Paes Barbearia</strong></a><br>Agendamento online em 4 passos e painel de gestão para barbearia.<br><sub>PHP · MySQL · Tailwind CSS · Docker</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://vfyx.github.io/projeto-3.html"><strong>Intellecta</strong></a><br>Comunidade escolar para estudantes trocarem conhecimento, feita em equipe para a feira de tecnologia.<br><sub>PHP · JavaScript · CSS · <a href="https://github.com/vfyx/Intellecta-Feira-Tech">código</a></sub></td>
-    <td width="50%" valign="top"><a href="https://vfyx.github.io/projeto-4.html"><strong>Pereba</strong></a><br>Galeria de serviços de serralheria, com portões, grades e coberturas por categoria.<br><sub>React · TypeScript · CSS · <a href="https://github.com/vfyx/Perebas-Oficina">código</a></sub></td>
-  </tr>
-</table>
-
-<br>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/miguel-barbosa-64774b433/"><img src="https://raw.githubusercontent.com/kqpu/kqpu/56ddc3b698000987bc9ef40d74f495ac9a157258/assets/social/linkedin.svg" width="220" height="54" alt="Meu perfil no LinkedIn" /></a>
 </p>
