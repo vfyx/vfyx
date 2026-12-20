@@ -8,14 +8,33 @@
 
 Python · Tailwind CSS · Kali Linux · JavaScript · PHP · MySQL
 
+<br>
+
+<a href="https://vfyx.github.io"><img src="assets/portfolio.svg" width="960" alt="Meu portfólio: vfyx.github.io, com projetos, serviços e contato. Abrir site." /></a>
+
 <p align="center">
   Aluno da instituição de ensino <strong>ETEC — Escola Técnica Estadual de São Paulo</strong>.<br>
-  Cursando o <strong>2º ano</strong> do curso de <strong>Informática para Internet</strong>.
+  Cursando o <strong>3º ano</strong> do curso de <strong>Informática para Internet</strong>.
 </p>
 
 <br>
 
 <img src="https://raw.githubusercontent.com/vfyx/vfyx/818b710ab2dff231bd06067ffda89974459f212d/assets/technologies.svg" width="960" alt="Tecnologias que conheço: Python, Tailwind CSS, Kali Linux (estudante em cibersegurança), JavaScript, PHP e MySQL, em cartões pretos com ícones monocromáticos." />
+
+<br>
+
+### Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://vfyx.github.io/projeto-1.html"><strong>Linares Decor</strong></a><br>Site de toldos, cortinas e persianas sob medida, com painel para atualizar os trabalhos.<br><sub>PHP · Tailwind CSS · JavaScript · <a href="https://github.com/vfyx/linares-decor">código</a></sub></td>
+    <td width="50%" valign="top"><a href="https://vfyx.github.io/projeto-2.html"><strong>Rony Paes Barbearia</strong></a><br>Agendamento online em 4 passos e painel de gestão para barbearia.<br><sub>PHP · MySQL · Tailwind CSS · Docker</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://vfyx.github.io/projeto-3.html"><strong>Intellecta</strong></a><br>Comunidade escolar para estudantes trocarem conhecimento, feita em equipe para a feira de tecnologia.<br><sub>PHP · JavaScript · CSS · <a href="https://github.com/vfyx/Intellecta-Feira-Tech">código</a></sub></td>
+    <td width="50%" valign="top"><a href="https://vfyx.github.io/projeto-4.html"><strong>Pereba</strong></a><br>Galeria de serviços de serralheria, com portões, grades e coberturas por categoria.<br><sub>React · TypeScript · CSS · <a href="https://github.com/vfyx/Perebas-Oficina">código</a></sub></td>
+  </tr>
+</table>
 
 <br>
 

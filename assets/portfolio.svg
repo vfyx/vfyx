@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112" role="img" aria-labelledby="title">
+<title id="title">Meu portfólio: vfyx.github.io</title>
+<rect x=".5" y=".5" width="959" height="111" rx="14" fill="#080808" stroke="#3b3b3b"/>
+<g transform="translate(36 30)" fill="none" stroke="#dddddd" stroke-width="2.4">
+  <circle cx="26" cy="26" r="24"/>
+  <ellipse cx="26" cy="26" rx="10" ry="24"/>
+  <path d="M3 18h46M3 34h46"/>
+</g>
+<text x="116" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#f2f2f2">Meu portfólio</text>
+<text x="116" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#9a9a9a">vfyx.github.io · projetos, serviços e contato</text>
+<rect x="772" y="34" width="152" height="44" rx="10" fill="#dddddd"/>
+<text x="796" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" fill="#111111">Abrir site</text>
+<path d="M893 63 905 51m-9 0h9v9" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
